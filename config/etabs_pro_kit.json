@@ -1,0 +1,7 @@
+{
+  "package": "etabs-pro-kit",
+  "target": "ETABS",
+  "version": "v3.4.1",
+  "arch": "x86_64",
+  "salt": "841ffe"
+}
