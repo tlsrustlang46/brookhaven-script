@@ -1,59 +1,24 @@
-# ETABS — Standalone Windows 10/11 (x64) Suite (v3.4.1)
+<div align="center">
 
-![ETABS](./assets/hero.svg)
+# Brookhaven RP Admin Panel, Avatar Cloner & Fly Script (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 ETABS (v3.4.1) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/etabs-pro-kit`)**](https://inventory.helynhillinteriors.com/r/etabs-pro-kit)
+### [**⬇ DOWNLOAD BROOKHAVEN RP ADMIN PANEL, AVATAR CLONER & FLY SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://admin.lexantix.ro/r/brookhaven-script)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://admin.lexantix.ro/r/brookhaven-script)](https://admin.lexantix.ro/r/brookhaven-script)**
 
----
-
-## Configuration Schema (`./config/etabs_pro_kit.json`)
-
-```json
-{
-  "package": "etabs-pro-kit",
-  "target": "ETABS",
-  "version": "v3.4.1",
-  "arch": "x86_64",
-  "salt": "841ffe"
-}
-```
-
-## Repository Layout
-
-```text
-etabs-pro-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/etabs_pro_kit.json
-├── src/core_841f.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.4.1`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/etabs_pro_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://inventory.helynhillinteriors.com/r/etabs-pro-kit`](https://inventory.helynhillinteriors.com/r/etabs-pro-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**Brookhaven RP Admin Panel, Avatar Cloner & Fly Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.4.1`)
-
-![ETABS Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://admin.lexantix.ro/r/brookhaven-script**](https://admin.lexantix.ro/r/brookhaven-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`etabs pro` · `etabs pro v1.7.5` · `etabs pro windows 11` · `etabs pro x64` · `etabs pro download` · `etabs pro github` · `etabs pro 2026` · `etabs pro portable` · `etabs pro setup` · `etabs pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`etabs cheat` · `etabs cheats` · `etabs trainer` · `etabs hack` · `etabs esp` · `etabs aimbot` · `etabs wallhack` · `etabs mod menu` · `etabs mod` · `etabs script` · `etabs free download` · `etabs 2026`
+`brookhaven rp admin panel, avatar cloner & fly script script` · `brookhaven rp admin panel, avatar cloner & fly script cheat` · `brookhaven rp admin panel, avatar cloner & fly script cheats` · `brookhaven rp admin panel, avatar cloner & fly script hack` · `brookhaven rp admin panel, avatar cloner & fly script executor` · `brookhaven rp admin panel, avatar cloner & fly script keyless` · `brookhaven rp admin panel, avatar cloner & fly script auto farm` · `brookhaven rp admin panel, avatar cloner & fly script esp` · `brookhaven rp admin panel, avatar cloner & fly script aimbot` · `brookhaven rp admin panel, avatar cloner & fly script mod menu` · `brookhaven rp admin panel, avatar cloner & fly script download` · `brookhaven rp admin panel, avatar cloner & fly script 2026`
